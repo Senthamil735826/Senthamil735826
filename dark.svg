@@ -381,14 +381,14 @@
       <animate attributeName="opacity" begin="6.4s" dur="0.8s" to="1" fill="freeze"/>
 
       <g>
-        <circle cx="648" cy="500" r="22" fill="rgba(16,185,129,0.12)" stroke="#10B981" stroke-width="1" filter=mailto:senthamil735826@gmail.com>
+        <circle cx="648" cy="500" r="22" fill="rgba(16,185,129,0.12)" stroke="#10B981" stroke-width="1" filter="mailto:senthamil735826@gmail.com">
           <animate attributeName="r" values="22;23.5;22" dur="3.8s" repeatCount="indefinite"/>
         </circle>
         <rect x="640" y="494" width="16" height="12" rx="2" fill="none" stroke="#F8FAFC" stroke-width="1.8"/>
         <path d="m641 496 7 5 7-5" fill="none" stroke="#F8FAFC" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
       </g>
       <g>
-        <circle cx="586" cy="500" r="22" fill="rgba(34,211,238,0.12)" stroke="#22D3EE" stroke-width="1" filter=https://www.linkedin.com/in/senthamil-selvan-j/>
+        <circle cx="586" cy="500" r="22" fill="rgba(34,211,238,0.12)" stroke="#22D3EE" stroke-width="1" filter="https://www.linkedin.com/in/senthamil-selvan-j"/>
           <animate attributeName="r" values="22;23.5;22" dur="3.4s" repeatCount="indefinite"/>
         </circle>
         <path d="M577 493h5.5v3c1-1.9 3.2-3.3 6-3.3 6.4 0 7.5 4 7.5 9.3v10h-5.7v-8.8c0-2.1 0-4.8-3-4.8-3 0-3.4 2.3-3.4 4.7v8.9H577z M573.3 493h5.7v19h-5.7z M576.2 484.5a3.3 3.3 0 1 1 0 6.6 3.3 3.3 0 0 1 0-6.6z" fill="#F8FAFC"/>
